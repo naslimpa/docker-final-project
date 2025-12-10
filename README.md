@@ -1,0 +1,3 @@
+```bash
+docker build -t myapp .
+docker run --rm myapp
